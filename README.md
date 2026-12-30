@@ -1,6 +1,6 @@
 # Mihomo Lite
 
-基于 **Electron + React + TypeScript** 的极简风格桌面客户端，直接驱动本地开源 **mihomo（Clash.Meta）** 内核。支持 **Windows** 与 **macOS**。
+基于 **Electron + React + TypeScript** 的极简风格桌面客户端，直接驱动本地开源 **mihomo（Clash.Meta）** 内核。
 
 ## 功能概览
 
@@ -42,12 +42,6 @@ pnpm run dist
 # 如需复用本地已下载的 Electron 目录
 pnpm exec electron-builder --win nsis -c.electronDist=node_modules/electron/dist
 ```
-
-## 内核路径说明
-
-本仓库**不包含**第三方 `mihomo` 二进制文件。应用启动时会自动检测常见路径，你也可以在 **设置 → mihomo 内核路径** 中手动选择：
-- **Windows**：`verge-mihomo.exe` / `verge-mihomo-alpha.exe`（例如 Clash Verge 安装目录）或项目 `core/` 目录
-- **macOS**：`/Applications/Clash Verge.app/Contents/MacOS/verge-mihomo`、`/opt/homebrew/bin/mihomo`、`/usr/local/bin/mihomo`
 
 ## 数据目录与安全说明
 
