@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-electron/
+release/
+build/*.ico
+build/*.png
+*.log
+.DS_Store
+Thumbs.db
